@@ -1,3 +1,9 @@
+<a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio — Night Shift 24/7. Listen live." width="100%"></a>
+
+▶ **[Listen live — FullStacc Radio 24/7](https://fullstacc.fun)** · [Embed the player](https://fullstacc.fun/embed) · [Stream URL](https://fullstacc.fun/stream)
+
+---
+
 # DeFi Risk Modelling Awesome
 
 This repository is a compilation of DeFi cryptoeconomic research and risk modelling research. The economics of lower level blockchain design, such as block production and MEV, is mostly out of scope of this repository.
